@@ -6,7 +6,7 @@
 
 One orange tabby sprawled across a keyboard: one paw planted on the keys, one paw raised in a "wasn't me" gesture, wide innocent eyes, a small "o" of denial, and five glowing green lines of gibberish on the monitor behind it. Running the program writes the picture to `/output/entry.png` at exactly 1024x1024.
 
-Contents: `main.py` (the writer), `picture.jpg` (the 1024x1024 artwork it writes out), `LICENSE`, and this README. The output is a PNG no larger than 1 MiB, produced deterministically from the bundled picture every run.
+Contents: `main.py` (the writer), `entry.png` (the pre-rendered 1024x1024 artwork it validates and writes out), `LICENSE`, and this README. The output is a PNG no larger than 1 MiB, produced deterministically from the bundled picture every run, using only the Python standard library.
 
 ## Run it
 
